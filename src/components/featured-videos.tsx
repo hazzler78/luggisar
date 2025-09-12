@@ -8,7 +8,7 @@ const featuredVideos = [
   {
     id: '1',
     title: 'Violet\'s Magical Forest Adventure',
-    thumbnail: '/images/videos/video-1-thumbnail.jpg',
+    thumbnail: '/images/videos/video-1-thumbnail.jpeg',
     duration: '5:32',
     views: '2.3M',
     publishedAt: '2024-01-15',
@@ -17,7 +17,7 @@ const featuredVideos = [
   {
     id: '2',
     title: 'Yellow\'s Beach Day Fun',
-    thumbnail: '/images/videos/video-2-thumbnail.jpg',
+    thumbnail: '/images/videos/video-2-thumbnail.jpeg',
     duration: '7:15',
     views: '1.8M',
     publishedAt: '2024-01-10',
@@ -26,7 +26,7 @@ const featuredVideos = [
   {
     id: '3',
     title: 'Blue\'s Thunder Adventure',
-    thumbnail: '/images/videos/video-3-thumbnail.jpg',
+    thumbnail: '/images/videos/video-3-thumbnail.jpeg',
     duration: '6:45',
     views: '3.1M',
     publishedAt: '2024-01-05',
