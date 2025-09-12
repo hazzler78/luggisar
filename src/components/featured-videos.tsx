@@ -7,30 +7,30 @@ import { Container } from './container'
 const featuredVideos = [
   {
     id: '1',
-    title: 'Luna\'s Magical Adventure',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Violet\'s Magical Forest Adventure',
+    thumbnail: '/images/videos/video-1-thumbnail.jpg',
     duration: '5:32',
     views: '2.3M',
     publishedAt: '2024-01-15',
-    description: 'Join Luna as she discovers a magical forest and meets new friends!'
+    description: 'Join Violet as she discovers a magical forest and meets new friends!'
   },
   {
     id: '2',
-    title: 'Sunny\'s Day at the Beach',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Yellow\'s Beach Day Fun',
+    thumbnail: '/images/videos/video-2-thumbnail.jpg',
     duration: '7:15',
     views: '1.8M',
     publishedAt: '2024-01-10',
-    description: 'Sunny has the best day ever at the beach with water games and sandcastles!'
+    description: 'Yellow has the best day ever at the beach with water games and sandcastles!'
   },
   {
     id: '3',
-    title: 'Storm\'s Thunder Adventure',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Blue\'s Thunder Adventure',
+    thumbnail: '/images/videos/video-3-thumbnail.jpg',
     duration: '6:45',
     views: '3.1M',
     publishedAt: '2024-01-05',
-    description: 'Storm faces his fears during an epic thunderstorm and learns to be brave!'
+    description: 'Blue faces their fears during an epic thunderstorm and learns to be brave!'
   }
 ]
 
@@ -55,8 +55,13 @@ export function FeaturedVideos() {
             className="group bg-white dark:bg-surface-800 rounded-3xl overflow-hidden shadow-soft hover:shadow-glow hover:-translate-y-2 transition-all duration-300 border border-surface-200 dark:border-surface-700"
           >
             {/* Thumbnail */}
-            <div className="relative aspect-video bg-gradient-to-br from-purple-400 to-primary-400">
-              <div className="absolute inset-0 flex items-center justify-center">
+            <div className="relative aspect-video">
+              <img
+                src={video.thumbnail}
+                alt={video.title}
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/20">
                 <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                   <Play className="h-8 w-8 text-white ml-1" />
                 </div>
