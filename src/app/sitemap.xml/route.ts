@@ -1,11 +1,18 @@
 import { NextResponse } from 'next/server'
 
+interface SitemapUrl {
+  url: string
+  lastModified: Date
+  changeFrequency: string
+  priority: number
+}
+
 export function GET() {
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://luggisar.com'
   const locales = ['en', 'sv']
   const pages = ['', '/videos', '/characters', '/blog', '/community', '/store', '/press', '/events', '/about', '/contact']
 
-  const urls = []
+  const urls: SitemapUrl[] = []
 
   // Generate URLs for each locale and page
   locales.forEach(locale => {
