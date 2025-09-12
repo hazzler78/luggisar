@@ -1,7 +1,6 @@
 "use client"
 
 import { useTranslations } from 'next-intl'
-import Image from 'next/image'
 import { Container } from './container'
 
 const characters = [
@@ -67,11 +66,9 @@ export function CharacterShowcase() {
               <div className="space-y-4">
                 {/* Character Avatar */}
                 <div className="w-20 h-20 mx-auto rounded-2xl overflow-hidden shadow-lg group-hover:scale-110 transition-transform duration-300">
-                  <Image
+                  <img
                     src={character.image}
                     alt={displayName}
-                    width={80}
-                    height={80}
                     className="w-full h-full object-cover"
                   />
                 </div>

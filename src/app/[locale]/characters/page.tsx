@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import { useTranslations } from 'next-intl'
-import Image from 'next/image'
 import { Heart, Star, Eye, Play, Sparkles, Moon, Sun, Zap, Cloud } from 'lucide-react'
 import { Container } from '@/components/container'
 
@@ -126,11 +125,9 @@ export default function CharactersPage() {
                   {/* Character Avatar */}
                   <div className="text-center mb-6">
                     <div className="w-24 h-24 mx-auto rounded-3xl overflow-hidden shadow-lg group-hover:scale-110 transition-transform duration-300 mb-4">
-                      <Image
+                      <img
                         src={character.image}
                         alt={character.name}
-                        width={96}
-                        height={96}
                         className="w-full h-full object-cover"
                       />
                     </div>
@@ -278,11 +275,9 @@ export default function CharactersPage() {
                     {/* Character Avatar */}
                     <div className="text-center mb-4">
                       <div className="w-16 h-16 mx-auto rounded-2xl overflow-hidden shadow-lg group-hover:scale-110 transition-transform duration-300 mb-3">
-                        <Image
+                        <img
                           src={character.avatar}
                           alt={character.name}
-                          width={64}
-                          height={64}
                           className="w-full h-full object-cover"
                         />
                       </div>
