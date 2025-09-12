@@ -8,16 +8,21 @@ import { Container } from '@/components/container'
 
 const characters = [
   {
-    id: 'bla',
-    name: 'Blå',
+    id: 'blue',
+    name: 'Blue',
+    nameSv: 'Blå',
     image: '/characters/bla/bla-main.png',
     avatar: '/characters/bla/bla-avatar.png',
     color: 'from-blue-400 to-blue-600',
     bgColor: 'from-blue-500/20 to-blue-600/20',
     personality: 'Calm, Thoughtful, Helpful',
-    description: 'The calm and thoughtful blue Luggisar who loves peaceful moments and helping others. Blå is known for their wisdom and ability to bring peace to any situation.',
-    backstory: 'Blå was born on a serene blue morning when the sky was perfectly clear. They have always been drawn to peaceful moments and helping others find their inner calm.',
+    personalitySv: 'Lugn, Tankfull, Hjälpsam',
+    description: 'The calm and thoughtful blue Luggisar who loves peaceful moments and helping others. Blue is known for their wisdom and ability to bring peace to any situation.',
+    descriptionSv: 'Den lugna och tankfulla blå Luggisar som älskar fredliga stunder och att hjälpa andra. Blå är känd för sin visdom och förmåga att bringa frid till alla situationer.',
+    backstory: 'Blue was born on a serene blue morning when the sky was perfectly clear. They have always been drawn to peaceful moments and helping others find their inner calm.',
+    backstorySv: 'Blå föddes en lugn blå morgon när himlen var perfekt klar. De har alltid dragits till fredliga stunder och att hjälpa andra hitta sin inre ro.',
     likes: ['Peaceful mornings', 'Helping others', 'Reading', 'Nature walks', 'Meditation'],
+    likesSv: ['Fredliga morgnar', 'Hjälpa andra', 'Läsa', 'Naturpromenader', 'Meditation'],
     stats: {
       adventures: 22,
       friends: 189,
@@ -27,16 +32,21 @@ const characters = [
     featured: true
   },
   {
-    id: 'gul',
-    name: 'Gul',
+    id: 'yellow',
+    name: 'Yellow',
+    nameSv: 'Gul',
     image: '/characters/gul/gul-main.png',
     avatar: '/characters/gul/gul-avatar.png',
     color: 'from-yellow-400 to-yellow-600',
     bgColor: 'from-yellow-500/20 to-yellow-600/20',
     personality: 'Cheerful, Energetic, Optimistic',
-    description: 'The cheerful and energetic yellow Luggisar who brings sunshine and joy to everyone. Gul\'s positive energy is contagious and lights up any room.',
-    backstory: 'Gul was born on the brightest day of summer when the sun was at its peak. Their infectious laughter and boundless energy make them the perfect companion for any adventure.',
+    personalitySv: 'Glad, Energisk, Optimistisk',
+    description: 'The cheerful and energetic yellow Luggisar who brings sunshine and joy to everyone. Yellow\'s positive energy is contagious and lights up any room.',
+    descriptionSv: 'Den glada och energiska gula Luggisar som sprider solsken och glädje till alla. Guls positiva energi är smittsam och lyser upp alla rum.',
+    backstory: 'Yellow was born on the brightest day of summer when the sun was at its peak. Their infectious laughter and boundless energy make them the perfect companion for any adventure.',
+    backstorySv: 'Gul föddes på den ljusaste dagen på sommaren när solen var på sitt högsta. Deras smittsamma skratt och gränslösa energi gör dem till den perfekta följeslagaren för alla äventyr.',
     likes: ['Sunny days', 'Making friends', 'Bright colors', 'Morning routines', 'Spreading joy'],
+    likesSv: ['Solfyllda dagar', 'Skapa vänner', 'Ljusa färger', 'Morgonrutiner', 'Sprida glädje'],
     stats: {
       adventures: 28,
       friends: 215,
@@ -46,16 +56,21 @@ const characters = [
     featured: true
   },
   {
-    id: 'lila',
-    name: 'Lila',
+    id: 'violet',
+    name: 'Violet',
+    nameSv: 'Lila',
     image: '/characters/lila/lila-main.png',
     avatar: '/characters/lila/lila-avatar.png',
     color: 'from-purple-400 to-purple-600',
     bgColor: 'from-purple-500/20 to-purple-600/20',
     personality: 'Creative, Mystical, Wise',
-    description: 'The creative and mystical purple Luggisar who loves magic and storytelling. Lila is known for their wisdom and ability to see beauty in the mysterious.',
-    backstory: 'Lila was born under a purple twilight sky when the stars first began to appear. They have always been drawn to the mysteries of creativity and the magic of storytelling.',
+    personalitySv: 'Kreativ, Mystisk, Vis',
+    description: 'The creative and mystical purple Luggisar who loves magic and storytelling. Violet is known for their wisdom and ability to see beauty in the mysterious.',
+    descriptionSv: 'Den kreativa och mystiska lila Luggisar som älskar magi och berättande. Lila är känd för sin visdom och förmåga att se skönhet i det mystiska.',
+    backstory: 'Violet was born under a purple twilight sky when the stars first began to appear. They have always been drawn to the mysteries of creativity and the magic of storytelling.',
+    backstorySv: 'Lila föddes under en lila skymningshimmel när stjärnorna först började synas. De har alltid dragits till kreativitetens mysterier och berättandets magi.',
     likes: ['Stargazing', 'Storytelling', 'Magic', 'Creative arts', 'Helping others dream'],
+    likesSv: ['Stjärnskådning', 'Berättande', 'Magi', 'Kreativa konstformer', 'Hjälpa andra drömma'],
     stats: {
       adventures: 25,
       friends: 167,
@@ -70,6 +85,7 @@ export default function CharactersPage() {
   const [selectedCharacter, setSelectedCharacter] = useState<string | null>(null)
   const [showBackstory, setShowBackstory] = useState<string | null>(null)
   const t = useTranslations('characters')
+  const locale = useTranslations('locale')
 
   const featuredCharacters = characters.filter(char => char.featured)
   const otherCharacters = characters.filter(char => !char.featured)

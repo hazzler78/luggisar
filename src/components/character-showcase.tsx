@@ -8,7 +8,7 @@ const characters = [
   {
     name: 'Blue',
     nameSv: 'Blå',
-    image: '/characters/blue/blue-main.png',
+    image: '/characters/bla/bla-main.png',
     color: 'from-blue-400 to-blue-600',
     description: 'The calm and thoughtful blue Luggisar who loves peaceful moments and helping others.',
     descriptionSv: 'Den lugna och tankfulla blå Luggisar som älskar fredliga stunder och att hjälpa andra.',
@@ -18,7 +18,7 @@ const characters = [
   {
     name: 'Yellow',
     nameSv: 'Gul',
-    image: '/characters/yellow/yellow-main.png',
+    image: '/characters/gul/gul-main.png',
     color: 'from-yellow-400 to-yellow-600',
     description: 'The cheerful and energetic yellow Luggisar who brings sunshine and joy to everyone.',
     descriptionSv: 'Den glada och energiska gula Luggisar som sprider solsken och glädje till alla.',
@@ -28,7 +28,7 @@ const characters = [
   {
     name: 'Violet',
     nameSv: 'Lila',
-    image: '/characters/violet/violet-main.png',
+    image: '/characters/lila/lila-main.png',
     color: 'from-purple-400 to-purple-600',
     description: 'The creative and mystical purple Luggisar who loves magic and storytelling.',
     descriptionSv: 'Den kreativa och mystiska lila Luggisar som älskar magi och berättande.',
