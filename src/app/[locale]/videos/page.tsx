@@ -241,7 +241,7 @@ export default function VideosPage() {
                   }`}
                 >
                   {/* Thumbnail */}
-                  <div className={`relative aspect-video bg-gradient-to-br from-purple-400 to-primary-400 ${
+                  <div className={`relative aspect-video ${
                     viewMode === 'list' ? 'w-80 flex-shrink-0' : ''
                   }`}>
                     <img
