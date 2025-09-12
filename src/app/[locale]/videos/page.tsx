@@ -8,74 +8,98 @@ import { Container } from '@/components/container'
 const videos = [
   {
     id: '1',
-    title: 'Luna\'s Magical Forest Adventure',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Violet\'s Magical Forest Adventure',
+    titleSv: 'Lilas Magiska Skogsäventyr',
+    thumbnail: '/images/videos/video-1-thumbnail.jpg',
     duration: '5:32',
     views: '2.3M',
     publishedAt: '2024-01-15',
-    description: 'Join Luna as she discovers a magical forest and meets new friends!',
-    tags: ['Adventure', 'Magic', 'Luna'],
-    playlist: 'Luna Adventures'
+    description: 'Join Violet as she discovers a magical forest and meets new friends!',
+    descriptionSv: 'Följ med Lila när hon upptäcker en magisk skog och träffar nya vänner!',
+    tags: ['Adventure', 'Magic', 'Violet'],
+    tagsSv: ['Äventyr', 'Magi', 'Lila'],
+    playlist: 'Violet Adventures',
+    playlistSv: 'Lilas Äventyr'
   },
   {
     id: '2',
-    title: 'Sunny\'s Beach Day Fun',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Yellow\'s Beach Day Fun',
+    titleSv: 'Guls Stranddag',
+    thumbnail: '/images/videos/video-2-thumbnail.jpg',
     duration: '7:15',
     views: '1.8M',
     publishedAt: '2024-01-10',
-    description: 'Sunny has the best day ever at the beach with water games and sandcastles!',
-    tags: ['Beach', 'Fun', 'Sunny'],
-    playlist: 'Sunny Adventures'
+    description: 'Yellow has the best day ever at the beach with water games and sandcastles!',
+    descriptionSv: 'Gul har den bästa dagen någonsin på stranden med vattenlekar och sandslott!',
+    tags: ['Beach', 'Fun', 'Yellow'],
+    tagsSv: ['Strand', 'Kul', 'Gul'],
+    playlist: 'Yellow Adventures',
+    playlistSv: 'Guls Äventyr'
   },
   {
     id: '3',
-    title: 'Storm\'s Thunder Adventure',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Blue\'s Thunder Adventure',
+    titleSv: 'Blås Åskäventyr',
+    thumbnail: '/images/videos/video-3-thumbnail.jpg',
     duration: '6:45',
     views: '3.1M',
     publishedAt: '2024-01-05',
-    description: 'Storm faces his fears during an epic thunderstorm and learns to be brave!',
-    tags: ['Adventure', 'Bravery', 'Storm'],
-    playlist: 'Storm Adventures'
+    description: 'Blue faces their fears during an epic thunderstorm and learns to be brave!',
+    descriptionSv: 'Blå möter sina rädslor under ett episkt åskväder och lär sig att vara modig!',
+    tags: ['Adventure', 'Bravery', 'Blue'],
+    tagsSv: ['Äventyr', 'Mod', 'Blå'],
+    playlist: 'Blue Adventures',
+    playlistSv: 'Blås Äventyr'
   },
   {
     id: '4',
-    title: 'Misty\'s Peaceful Morning',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Violet\'s Peaceful Morning',
+    titleSv: 'Lilas Fredliga Morgon',
+    thumbnail: '/images/videos/video-4-thumbnail.jpg',
     duration: '4:20',
     views: '1.2M',
     publishedAt: '2024-01-01',
-    description: 'Join Misty for a calm and peaceful morning in the foggy forest.',
-    tags: ['Peaceful', 'Morning', 'Misty'],
-    playlist: 'Misty Adventures'
+    description: 'Join Violet for a calm and peaceful morning in the magical forest.',
+    descriptionSv: 'Följ med Lila för en lugn och fredlig morgon i den magiska skogen.',
+    tags: ['Peaceful', 'Morning', 'Violet'],
+    tagsSv: ['Fredlig', 'Morgon', 'Lila'],
+    playlist: 'Violet Adventures',
+    playlistSv: 'Lilas Äventyr'
   },
   {
     id: '5',
-    title: 'Luna and Sunny\'s Friendship',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Violet and Yellow\'s Friendship',
+    titleSv: 'Lilas och Guls Vänskap',
+    thumbnail: '/images/videos/video-5-thumbnail.jpg',
     duration: '8:30',
     views: '2.8M',
     publishedAt: '2023-12-25',
-    description: 'Watch as Luna and Sunny discover the power of friendship and teamwork.',
-    tags: ['Friendship', 'Teamwork', 'Luna', 'Sunny'],
-    playlist: 'Friendship Stories'
+    description: 'Watch as Violet and Yellow discover the power of friendship and teamwork.',
+    descriptionSv: 'Se hur Lila och Gul upptäcker kraften i vänskap och samarbete.',
+    tags: ['Friendship', 'Teamwork', 'Violet', 'Yellow'],
+    tagsSv: ['Vänskap', 'Samarbete', 'Lila', 'Gul'],
+    playlist: 'Friendship Stories',
+    playlistSv: 'Vänskapsberättelser'
   },
   {
     id: '6',
-    title: 'Storm and Misty\'s Adventure',
-    thumbnail: '/api/placeholder/400/225',
+    title: 'Blue and Violet\'s Adventure',
+    titleSv: 'Blås och Lilas Äventyr',
+    thumbnail: '/images/videos/video-6-thumbnail.jpg',
     duration: '9:15',
     views: '1.5M',
     publishedAt: '2023-12-20',
     description: 'An unlikely duo embarks on an adventure that changes everything.',
-    tags: ['Adventure', 'Partnership', 'Storm', 'Misty'],
-    playlist: 'Storm Adventures'
+    descriptionSv: 'Ett osannolikt par ger sig ut på ett äventyr som förändrar allt.',
+    tags: ['Adventure', 'Partnership', 'Blue', 'Violet'],
+    tagsSv: ['Äventyr', 'Partnerskap', 'Blå', 'Lila'],
+    playlist: 'Blue Adventures',
+    playlistSv: 'Blås Äventyr'
   }
 ]
 
-const playlists = ['All', 'Luna Adventures', 'Sunny Adventures', 'Storm Adventures', 'Misty Adventures', 'Friendship Stories']
-const tags = ['Adventure', 'Magic', 'Luna', 'Sunny', 'Storm', 'Misty', 'Beach', 'Fun', 'Bravery', 'Peaceful', 'Morning', 'Friendship', 'Teamwork', 'Partnership']
+const playlists = ['All', 'Violet Adventures', 'Yellow Adventures', 'Blue Adventures', 'Friendship Stories']
+const tags = ['Adventure', 'Magic', 'Violet', 'Yellow', 'Blue', 'Beach', 'Fun', 'Bravery', 'Peaceful', 'Morning', 'Friendship', 'Teamwork', 'Partnership']
 
 export default function VideosPage() {
   const [searchTerm, setSearchTerm] = useState('')
@@ -83,6 +107,7 @@ export default function VideosPage() {
   const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid')
   const t = useTranslations('videos')
+  const locale = useTranslations('locale')
 
   const filteredVideos = videos.filter(video => {
     const matchesSearch = video.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -201,67 +226,80 @@ export default function VideosPage() {
               ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'
               : 'space-y-6'
           }>
-            {filteredVideos.map((video) => (
-              <div
-                key={video.id}
-                className={`group bg-white dark:bg-surface-800 rounded-3xl overflow-hidden shadow-soft hover:shadow-glow hover:-translate-y-2 transition-all duration-300 border border-surface-200 dark:border-surface-700 ${
-                  viewMode === 'list' ? 'flex' : ''
-                }`}
-              >
-                {/* Thumbnail */}
-                <div className={`relative aspect-video bg-gradient-to-br from-purple-400 to-primary-400 ${
-                  viewMode === 'list' ? 'w-80 flex-shrink-0' : ''
-                }`}>
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                      <Play className="h-8 w-8 text-white ml-1" />
-                    </div>
-                  </div>
-                  
-                  {/* Duration Badge */}
-                  <div className="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded-lg flex items-center space-x-1">
-                    <Clock className="h-3 w-3" />
-                    <span>{video.duration}</span>
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className={`p-6 space-y-4 ${viewMode === 'list' ? 'flex-1' : ''}`}>
-                  <div>
-                    <h3 className="text-lg font-bold text-surface-900 dark:text-surface-100 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-200">
-                      {video.title}
-                    </h3>
-                    <p className="text-sm text-surface-600 dark:text-surface-400 mt-2 leading-relaxed">
-                      {video.description}
-                    </p>
-                  </div>
-
-                  {/* Tags */}
-                  <div className="flex flex-wrap gap-2">
-                    {video.tags.map(tag => (
-                      <span
-                        key={tag}
-                        className="px-2 py-1 bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 text-xs rounded-full"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Stats */}
-                  <div className="flex items-center justify-between text-sm text-surface-500 dark:text-surface-400">
-                    <div className="flex items-center space-x-4">
-                      <div className="flex items-center space-x-1">
-                        <Eye className="h-4 w-4" />
-                        <span>{video.views} {t('views')}</span>
+            {filteredVideos.map((video) => {
+              const currentLocale = locale('current') || 'en'
+              const displayTitle = currentLocale === 'sv' ? video.titleSv : video.title
+              const displayDescription = currentLocale === 'sv' ? video.descriptionSv : video.description
+              const displayTags = currentLocale === 'sv' ? video.tagsSv : video.tags
+              const displayPlaylist = currentLocale === 'sv' ? video.playlistSv : video.playlist
+              
+              return (
+                <div
+                  key={video.id}
+                  className={`group bg-white dark:bg-surface-800 rounded-3xl overflow-hidden shadow-soft hover:shadow-glow hover:-translate-y-2 transition-all duration-300 border border-surface-200 dark:border-surface-700 ${
+                    viewMode === 'list' ? 'flex' : ''
+                  }`}
+                >
+                  {/* Thumbnail */}
+                  <div className={`relative aspect-video bg-gradient-to-br from-purple-400 to-primary-400 ${
+                    viewMode === 'list' ? 'w-80 flex-shrink-0' : ''
+                  }`}>
+                    <img
+                      src={video.thumbnail}
+                      alt={displayTitle}
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center bg-black/20">
+                      <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Play className="h-8 w-8 text-white ml-1" />
                       </div>
-                      <span>{video.playlist}</span>
                     </div>
-                    <span>{new Date(video.publishedAt).toLocaleDateString()}</span>
+                    
+                    {/* Duration Badge */}
+                    <div className="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded-lg flex items-center space-x-1">
+                      <Clock className="h-3 w-3" />
+                      <span>{video.duration}</span>
+                    </div>
+                  </div>
+
+                  {/* Content */}
+                  <div className={`p-6 space-y-4 ${viewMode === 'list' ? 'flex-1' : ''}`}>
+                    <div>
+                      <h3 className="text-lg font-bold text-surface-900 dark:text-surface-100 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-200">
+                        {displayTitle}
+                      </h3>
+                      <p className="text-sm text-surface-600 dark:text-surface-400 mt-2 leading-relaxed">
+                        {displayDescription}
+                      </p>
+                    </div>
+
+                    {/* Tags */}
+                    <div className="flex flex-wrap gap-2">
+                      {displayTags.map(tag => (
+                        <span
+                          key={tag}
+                          className="px-2 py-1 bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 text-xs rounded-full"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+
+                    {/* Stats */}
+                    <div className="flex items-center justify-between text-sm text-surface-500 dark:text-surface-400">
+                      <div className="flex items-center space-x-4">
+                        <div className="flex items-center space-x-1">
+                          <Eye className="h-4 w-4" />
+                          <span>{video.views} {t('views')}</span>
+                        </div>
+                        <span>{displayPlaylist}</span>
+                      </div>
+                      <span>{new Date(video.publishedAt).toLocaleDateString()}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              )
+            })}
           </div>
 
           {/* No Results */}

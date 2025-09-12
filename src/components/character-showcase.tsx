@@ -6,75 +6,92 @@ import { Container } from './container'
 
 const characters = [
   {
-    name: 'Blå',
-    image: '/characters/bla/bla-main.png',
+    name: 'Blue',
+    nameSv: 'Blå',
+    image: '/characters/blue/blue-main.png',
     color: 'from-blue-400 to-blue-600',
     description: 'The calm and thoughtful blue Luggisar who loves peaceful moments and helping others.',
-    personality: 'Calm, Thoughtful, Helpful'
+    descriptionSv: 'Den lugna och tankfulla blå Luggisar som älskar fredliga stunder och att hjälpa andra.',
+    personality: 'Calm, Thoughtful, Helpful',
+    personalitySv: 'Lugn, Tankfull, Hjälpsam'
   },
   {
-    name: 'Gul',
-    image: '/characters/gul/gul-main.png',
+    name: 'Yellow',
+    nameSv: 'Gul',
+    image: '/characters/yellow/yellow-main.png',
     color: 'from-yellow-400 to-yellow-600',
     description: 'The cheerful and energetic yellow Luggisar who brings sunshine and joy to everyone.',
-    personality: 'Cheerful, Energetic, Optimistic'
+    descriptionSv: 'Den glada och energiska gula Luggisar som sprider solsken och glädje till alla.',
+    personality: 'Cheerful, Energetic, Optimistic',
+    personalitySv: 'Glad, Energisk, Optimistisk'
   },
   {
-    name: 'Lila',
-    image: '/characters/lila/lila-main.png',
+    name: 'Violet',
+    nameSv: 'Lila',
+    image: '/characters/violet/violet-main.png',
     color: 'from-purple-400 to-purple-600',
     description: 'The creative and mystical purple Luggisar who loves magic and storytelling.',
-    personality: 'Creative, Mystical, Wise'
+    descriptionSv: 'Den kreativa och mystiska lila Luggisar som älskar magi och berättande.',
+    personality: 'Creative, Mystical, Wise',
+    personalitySv: 'Kreativ, Mystisk, Vis'
   }
 ]
 
 export function CharacterShowcase() {
   const t = useTranslations('common')
+  const locale = useTranslations('locale')
 
   return (
     <div className="space-y-12">
       <div className="text-center space-y-4">
         <h2 className="text-3xl md:text-4xl font-bold gradient-text">
-          Meet the Luggisar Characters
+          {t('characters.title')}
         </h2>
         <p className="text-lg text-surface-600 dark:text-surface-300 max-w-2xl mx-auto">
-          Each character has their own unique personality and story. Discover their world and join their adventures!
+          {t('characters.subtitle')}
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        {characters.map((character, index) => (
-          <div
-            key={character.name}
-            className="group bg-white dark:bg-surface-800 rounded-3xl p-6 shadow-soft hover:shadow-glow hover:-translate-y-2 transition-all duration-300 border border-surface-200 dark:border-surface-700"
-          >
-            <div className="space-y-4">
-              {/* Character Avatar */}
-              <div className="w-20 h-20 mx-auto rounded-2xl overflow-hidden shadow-lg group-hover:scale-110 transition-transform duration-300">
-                <Image
-                  src={character.image}
-                  alt={character.name}
-                  width={80}
-                  height={80}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {characters.map((character, index) => {
+          const currentLocale = locale('current') || 'en'
+          const displayName = currentLocale === 'sv' ? character.nameSv : character.name
+          const displayDescription = currentLocale === 'sv' ? character.descriptionSv : character.description
+          const displayPersonality = currentLocale === 'sv' ? character.personalitySv : character.personality
+          
+          return (
+            <div
+              key={character.name}
+              className="group bg-white dark:bg-surface-800 rounded-3xl p-6 shadow-soft hover:shadow-glow hover:-translate-y-2 transition-all duration-300 border border-surface-200 dark:border-surface-700"
+            >
+              <div className="space-y-4">
+                {/* Character Avatar */}
+                <div className="w-20 h-20 mx-auto rounded-2xl overflow-hidden shadow-lg group-hover:scale-110 transition-transform duration-300">
+                  <Image
+                    src={character.image}
+                    alt={displayName}
+                    width={80}
+                    height={80}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
 
-              {/* Character Info */}
-              <div className="text-center space-y-2">
-                <h3 className="text-xl font-bold text-surface-900 dark:text-surface-100">
-                  {character.name}
-                </h3>
+                {/* Character Info */}
+                <div className="text-center space-y-2">
+                  <h3 className="text-xl font-bold text-surface-900 dark:text-surface-100">
+                    {displayName}
+                  </h3>
                 <p className="text-sm text-surface-600 dark:text-surface-400 leading-relaxed">
-                  {character.description}
+                  {displayDescription}
                 </p>
                 <div className="text-xs text-purple-600 dark:text-purple-400 font-medium">
-                  {character.personality}
+                  {displayPersonality}
                 </div>
               </div>
             </div>
           </div>
-        ))}
+          )
+        })}
       </div>
 
       <div className="text-center">

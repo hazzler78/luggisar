@@ -188,6 +188,13 @@
     "search": "Search",
     "filter": "Filter",
     "sort": "Sort",
-    "language": "Language"
+    "language": "Language",
+    "characters": {
+      "title": "Meet the Luggisar Characters",
+      "subtitle": "Each character has their own unique personality and story. Discover their world and join their adventures!"
+    }
+  },
+  "locale": {
+    "current": "en"
   }
 }

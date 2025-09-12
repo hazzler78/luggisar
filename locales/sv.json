@@ -188,6 +188,13 @@
     "search": "Sök",
     "filter": "Filtrera",
     "sort": "Sortera",
-    "language": "Språk"
+    "language": "Språk",
+    "characters": {
+      "title": "Träffa Luggisar-karaktärerna",
+      "subtitle": "Varje karaktär har sin egen unika personlighet och historia. Upptäck deras värld och gå med i deras äventyr!"
+    }
+  },
+  "locale": {
+    "current": "sv"
   }
 }
